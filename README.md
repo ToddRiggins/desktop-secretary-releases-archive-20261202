@@ -1,6 +1,88 @@
-# Desktop Secretary releases
+<p align="center">
+  <img src="banner.svg" alt="Desktop Secretary — tabbed desktop groups for Windows" width="100%">
+</p>
 
-Release assets for Desktop Secretary (C++ build).
+<p align="center">
+  <a href="https://github.com/ToddRiggins/desktop-secretary-releases/releases/latest">
+    <img alt="Download Desktop Secretary 0.3.1" src="https://img.shields.io/badge/Download-0.3.1-46d39a?style=for-the-badge">
+  </a>
+  <a href="https://github.com/ToddRiggins/desktop-secretary">
+    <img alt="Source repository" src="https://img.shields.io/badge/Source-desktop--secretary-62cdfd?style=for-the-badge">
+  </a>
+  <img alt="Windows 10/11" src="https://img.shields.io/badge/Windows-10%20%2F%2011-a78bfa?style=for-the-badge">
+  <img alt="MIT License" src="https://img.shields.io/badge/license-MIT-f4c76b?style=for-the-badge">
+</p>
 
-No releases are published yet. The retired Godot 2.0.x releases were withdrawn on
-2026-12-01.
+# Desktop Secretary — downloads & update feed
+
+This **public** repository hosts the installers, release notes, and the update
+feed for **Desktop Secretary**.
+
+The application source code lives in the source repository:
+
+➡️ **[ToddRiggins/desktop-secretary](https://github.com/ToddRiggins/desktop-secretary)**
+*(private repository; owner access required)*
+
+⬅️ From the source repository, use the **Releases & update feed** link to come
+back here.
+
+## ⬇️ Latest release
+
+**Desktop Secretary 0.3.1**
+
+- [Download the installer](https://github.com/ToddRiggins/desktop-secretary-releases/releases/latest/download/DesktopSecretary-Setup-0.3.1.exe)
+- [Release notes](https://github.com/ToddRiggins/desktop-secretary-releases/releases/tag/v0.3.1)
+- [All releases](https://github.com/ToddRiggins/desktop-secretary-releases/releases)
+
+The installer is per-user and does not require administrator rights. It
+installs to `%LOCALAPPDATA%\Programs\Desktop Secretary`, adds Start-menu and
+optional desktop shortcuts, and registers an uninstaller in Windows Settings →
+Apps.
+
+## 🔗 Repository map
+
+| Repository | Purpose |
+|---|---|
+| **[desktop-secretary](https://github.com/ToddRiggins/desktop-secretary)** | Source code, issues, development (private) |
+| **[desktop-secretary-releases](https://github.com/ToddRiggins/desktop-secretary-releases)** | This repository: installers, release notes, public update feed |
+| **[Source releases page](https://github.com/ToddRiggins/desktop-secretary/releases)** | Mirror of source-tagged releases (private) |
+| **[Manual](https://github.com/ToddRiggins/desktop-secretary/blob/main/docs/manual.html)** | Full usage guide (private repository) |
+
+## 🔄 How the update feed works
+
+Desktop Secretary checks this repository automatically two seconds after
+startup, and whenever **Check for updates…** is chosen:
+
+```text
+GET https://api.github.com/repos/ToddRiggins/desktop-secretary-releases/releases?per_page=10
+```
+
+It compares the newest release tag with the running version. When a newer
+version exists, the app offers **Download now / Cancel**, shows download
+progress, and then offers to launch the downloaded installer. When up to date
+or offline, the startup check stays silent.
+
+No account, token, or authentication is needed: this repository is public
+specifically so the updater can read the feed.
+
+## 📚 Versions
+
+| Version | Installer |
+|---|---|
+| 0.3.1 | [DesktopSecretary-Setup-0.3.1.exe](https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.3.1/DesktopSecretary-Setup-0.3.1.exe) |
+| 0.3.0 | [DesktopSecretary-Setup-0.3.0.exe](https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.3.0/DesktopSecretary-Setup-0.3.0.exe) |
+
+## 🗃️ What the installer does
+
+- Installs `DesktopSecretary.exe`, the manual, README, and license under
+  `%LOCALAPPDATA%\Programs\Desktop Secretary`.
+- Adds a Start-menu shortcut and an optional desktop shortcut.
+- Optionally starts the app with Windows.
+- Adds an uninstaller under **Settings → Apps → Installed apps**.
+- The uninstaller removes the app but **does not delete grouped files** under
+  `%LOCALAPPDATA%\Desktop Secretary\Groups`.
+
+## 📄 License
+
+MIT. The application source and full license are in the
+[source repository](https://github.com/ToddRiggins/desktop-secretary).
