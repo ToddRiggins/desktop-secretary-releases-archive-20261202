@@ -21,7 +21,6 @@ feed for **Desktop Secretary**.
 The application source code lives in the source repository:
 
 ➡️ **[ToddRiggins/desktop-secretary](https://github.com/ToddRiggins/desktop-secretary)**
-*(private repository; owner access required)*
 
 ⬅️ From the source repository, use the **Releases & update feed** link to come
 back here.
@@ -43,10 +42,10 @@ Apps.
 
 | Repository | Purpose |
 |---|---|
-| **[desktop-secretary](https://github.com/ToddRiggins/desktop-secretary)** | Source code, issues, development (private) |
+| **[desktop-secretary](https://github.com/ToddRiggins/desktop-secretary)** | Source code, issues, development |
 | **[desktop-secretary-releases](https://github.com/ToddRiggins/desktop-secretary-releases)** | This repository: installers, release notes, public update feed |
-| **[Source releases page](https://github.com/ToddRiggins/desktop-secretary/releases)** | Mirror of source-tagged releases (private) |
-| **[Manual](https://github.com/ToddRiggins/desktop-secretary/blob/main/docs/manual.html)** | Full usage guide (private repository) |
+| **[Source releases page](https://github.com/ToddRiggins/desktop-secretary/releases)** | Source-tagged releases and source archives |
+| **[Manual](https://github.com/ToddRiggins/desktop-secretary/blob/main/docs/manual.html)** | Full usage guide |
 
 ## 🔄 How the update feed works
 
