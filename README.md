@@ -74,26 +74,6 @@ specifically so the updater can read the feed.
 | Version | Installer |
 |---|---|
 | 0.6.2 | [DesktopSecretary-Setup-0.6.2.exe](https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.6.2/DesktopSecretary-Setup-0.6.2.exe) |
-| 0.6.1 | [DesktopSecretary-Setup-0.6.1.exe](https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.6.1/DesktopSecretary-Setup-0.6.1.exe) |
-| 0.6.0 | [DesktopSecretary-Setup-0.6.0.exe](https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.6.0/DesktopSecretary-Setup-0.6.0.exe) |
-| 0.5.1 | [DesktopSecretary-Setup-0.5.1.exe](https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.5.1/DesktopSecretary-Setup-0.5.1.exe) |
-| 0.5.0 | [DesktopSecretary-Setup-0.5.0.exe](https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.5.0/DesktopSecretary-Setup-0.5.0.exe) |
-| 0.4.9 | [DesktopSecretary-Setup-0.4.9.exe](https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.4.9/DesktopSecretary-Setup-0.4.9.exe) |
-| 0.4.8 | [DesktopSecretary-Setup-0.4.8.exe](https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.4.8/DesktopSecretary-Setup-0.4.8.exe) |
-| 0.4.7 | [DesktopSecretary-Setup-0.4.7.exe](https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.4.7/DesktopSecretary-Setup-0.4.7.exe) |
-| 0.4.6 | [DesktopSecretary-Setup-0.4.6.exe](https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.4.6/DesktopSecretary-Setup-0.4.6.exe) |
-| 0.4.5 | [DesktopSecretary-Setup-0.4.5.exe](https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.4.5/DesktopSecretary-Setup-0.4.5.exe) |
-| 0.4.4 | [DesktopSecretary-Setup-0.4.4.exe](https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.4.4/DesktopSecretary-Setup-0.4.4.exe) |
-| 0.4.3 | [DesktopSecretary-Setup-0.4.3.exe](https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.4.3/DesktopSecretary-Setup-0.4.3.exe) |
-| 0.4.2 | [DesktopSecretary-Setup-0.4.2.exe](https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.4.2/DesktopSecretary-Setup-0.4.2.exe) |
-| 0.4.1 | [DesktopSecretary-Setup-0.4.1.exe](https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.4.1/DesktopSecretary-Setup-0.4.1.exe) |
-| 0.4.0 | [DesktopSecretary-Setup-0.4.0.exe](https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.4.0/DesktopSecretary-Setup-0.4.0.exe) |
-| 0.3.5 | [DesktopSecretary-Setup-0.3.5.exe](https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.3.5/DesktopSecretary-Setup-0.3.5.exe) |
-| 0.3.4 | [DesktopSecretary-Setup-0.3.4.exe](https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.3.4/DesktopSecretary-Setup-0.3.4.exe) |
-| 0.3.3 | [DesktopSecretary-Setup-0.3.3.exe](https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.3.3/DesktopSecretary-Setup-0.3.3.exe) |
-| 0.3.2 | [DesktopSecretary-Setup-0.3.2.exe](https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.3.2/DesktopSecretary-Setup-0.3.2.exe) |
-| 0.3.1 | [DesktopSecretary-Setup-0.3.1.exe](https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.3.1/DesktopSecretary-Setup-0.3.1.exe) |
-| 0.3.0 | [DesktopSecretary-Setup-0.3.0.exe](https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.3.0/DesktopSecretary-Setup-0.3.0.exe) |
 
 ## 🗃️ What the installer does
 
