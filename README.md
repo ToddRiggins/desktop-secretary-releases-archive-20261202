@@ -57,10 +57,10 @@ Desktop Secretary checks this repository automatically two seconds after
 startup, and whenever **Check for updates…** is chosen:
 
 ```text
-GET https://api.github.com/repos/ToddRiggins/desktop-secretary-releases/releases?per_page=10
+GET https://api.github.com/repos/ToddRiggins/desktop-secretary-releases/releases/latest
 ```
 
-It compares the newest release tag with the running version. When a newer
+It compares the latest release tag with the running version, falling back to the releases list if needed. When a newer
 version exists, the app offers **Download / Cancel**,
 shows download progress, verifies the installer with SHA-256, and then offers to
 launch it. Automatic checks are cached for 24 hours. When up to date or offline,
