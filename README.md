@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/ToddRiggins/desktop-secretary-releases/releases/latest">
-    <img alt="Download Desktop Secretary 0.4.2" src="https://img.shields.io/badge/Download-0.4.2-46d39a?style=for-the-badge">
+    <img alt="Download Desktop Secretary 0.4.3" src="https://img.shields.io/badge/Download-0.4.3-46d39a?style=for-the-badge">
   </a>
   <a href="https://github.com/ToddRiggins/desktop-secretary">
     <img alt="Source repository" src="https://img.shields.io/badge/Source-desktop--secretary-62cdfd?style=for-the-badge">
@@ -27,10 +27,10 @@ back here.
 
 ## ⬇️ Latest release
 
-**Desktop Secretary 0.4.2**
+**Desktop Secretary 0.4.3**
 
-- [Download the installer](https://github.com/ToddRiggins/desktop-secretary-releases/releases/latest/download/DesktopSecretary-Setup-0.4.2.exe)
-- [Release notes](https://github.com/ToddRiggins/desktop-secretary-releases/releases/tag/v0.4.2)
+- [Download the installer](https://github.com/ToddRiggins/desktop-secretary-releases/releases/latest/download/DesktopSecretary-Setup-0.4.3.exe)
+- [Release notes](https://github.com/ToddRiggins/desktop-secretary-releases/releases/tag/v0.4.3)
 - [All releases](https://github.com/ToddRiggins/desktop-secretary-releases/releases)
 
 The installer is per-user and does not require administrator rights. It
@@ -69,6 +69,7 @@ specifically so the updater can read the feed.
 
 | Version | Installer |
 |---|---|
+| 0.4.3 | [DesktopSecretary-Setup-0.4.3.exe](https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.4.3/DesktopSecretary-Setup-0.4.3.exe) |
 | 0.4.2 | [DesktopSecretary-Setup-0.4.2.exe](https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.4.2/DesktopSecretary-Setup-0.4.2.exe) |
 | 0.4.1 | [DesktopSecretary-Setup-0.4.1.exe](https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.4.1/DesktopSecretary-Setup-0.4.1.exe) |
 | 0.4.0 | [DesktopSecretary-Setup-0.4.0.exe](https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.4.0/DesktopSecretary-Setup-0.4.0.exe) |
