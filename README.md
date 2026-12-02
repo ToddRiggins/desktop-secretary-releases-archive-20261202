@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/ToddRiggins/desktop-secretary-releases/releases/latest">
-    <img alt="Download Desktop Secretary 0.5.1" src="https://img.shields.io/badge/Download-0.5.1-46d39a?style=for-the-badge">
+    <img alt="Download Desktop Secretary 0.6.0" src="https://img.shields.io/badge/Download-0.6.0-46d39a?style=for-the-badge">
   </a>
   <a href="https://github.com/ToddRiggins/desktop-secretary">
     <img alt="Source repository" src="https://img.shields.io/badge/Source-desktop--secretary-62cdfd?style=for-the-badge">
@@ -27,14 +27,14 @@ back here.
 
 ## ⬇️ Latest release
 
-**Desktop Secretary 0.5.1**
+**Desktop Secretary 0.6.0**
 
 <p align="center">
   <img src="group-preview.png" alt="Desktop Secretary group with colored tabs and real files" width="760">
 </p>
 
-- [Download the installer](https://github.com/ToddRiggins/desktop-secretary-releases/releases/latest/download/DesktopSecretary-Setup-0.5.1.exe)
-- [Release notes](https://github.com/ToddRiggins/desktop-secretary-releases/releases/tag/v0.5.1)
+- [Download the installer](https://github.com/ToddRiggins/desktop-secretary-releases/releases/latest/download/DesktopSecretary-Setup-0.6.0.exe)
+- [Release notes](https://github.com/ToddRiggins/desktop-secretary-releases/releases/tag/v0.6.0)
 - [All releases](https://github.com/ToddRiggins/desktop-secretary-releases/releases)
 
 The installer is per-user and does not require administrator rights. It
@@ -73,6 +73,7 @@ specifically so the updater can read the feed.
 
 | Version | Installer |
 |---|---|
+| 0.6.0 | [DesktopSecretary-Setup-0.6.0.exe](https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.6.0/DesktopSecretary-Setup-0.6.0.exe) |
 | 0.5.1 | [DesktopSecretary-Setup-0.5.1.exe](https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.5.1/DesktopSecretary-Setup-0.5.1.exe) |
 | 0.5.0 | [DesktopSecretary-Setup-0.5.0.exe](https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.5.0/DesktopSecretary-Setup-0.5.0.exe) |
 | 0.4.9 | [DesktopSecretary-Setup-0.4.9.exe](https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.4.9/DesktopSecretary-Setup-0.4.9.exe) |
